@@ -33,6 +33,20 @@ flowchart LR
   Actions --> Inbox
 ```
 
+## Governance Flow (Redacted)
+
+```mermaid
+sequenceDiagram
+  participant Mailbox
+  participant Classifier
+  participant Audit
+  participant Rollback
+  Mailbox->>Classifier: New message
+  Classifier->>Audit: Log decision
+  Classifier->>Mailbox: Apply action
+  Audit-->>Rollback: Enable reversal
+```
+
 ## Example Outputs
 - `examples/classification-summary.md`
 
