@@ -1,5 +1,9 @@
 # Privacy-First Email Intelligence (Public Overview)
 
+![Status](https://img.shields.io/badge/status-public--safe-brightgreen)
+![Scope](https://img.shields.io/badge/scope-redacted-blue)
+![License](https://img.shields.io/badge/license-proprietary-lightgrey)
+
 Privacy-preserving inbox automation with auditability, rollback, and PII boundaries. This public repo is a safe overview focused on governance design, not production code.
 
 ## Scope and Redaction
