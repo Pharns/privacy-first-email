@@ -41,6 +41,24 @@ sequenceDiagram
   Audit-->>Rollback: Enable reversal
 ```
 
+## Threat Model (Redacted)
+
+```mermaid
+flowchart LR
+  Mailbox --> Connector
+  Connector --> Classifier
+  Classifier --> Audit[(Audit Log)]
+  Audit --> Rollback
+```
+
+## Compliance Mapping (Sample)
+
+| Control | Evidence Signal | Purpose |
+| --- | --- | --- |
+| SOC2 CC2 | Audit trail | Change transparency |
+| NIST PR.DS | PII redaction | Data protection |
+| ISO A.12 | Log retention | Auditability |
+
 ## Example Outputs
 - `examples/classification-summary.md`
 
@@ -48,6 +66,11 @@ sequenceDiagram
 - Includes architecture summary, privacy boundaries, and example outputs.
 - No connectors, credentials, or production pipelines.
 - Examples are synthetic and non-client.
+
+## Key Decisions
+- PII redaction before AI processing.
+- All actions logged with rollback.
+- Redacted public outputs to protect IP and privacy.
 
 ## Disclaimer
 This is a public-safe overview. Do not use as a production system. No client data, proprietary logic, or production infrastructure details are included.
